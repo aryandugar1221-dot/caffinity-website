@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Caffinity - From Bean to Cup</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background-color: #f5f5f5; }
+    header { background: #6f4e37; color: white; text-align: center; padding: 20px; }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    header p { margin: 5px 0 0; font-size: 1.2rem; }
+    nav { background: #4a3322; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 15px; text-decoration: none; font-size: 1.1rem; }
+    .hero { background: url('https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1200&q=80') no-repeat center center/cover; height: 400px; display: flex; justify-content: center; align-items: center; color: white; text-shadow: 2px 2px 5px #000; font-size: 2rem; }
+    .container { padding: 40px; }
+    .section-title { text-align: center; font-size: 2rem; margin-bottom: 20px; }
+    .products { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+    .product { background: white; border-radius: 10px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); padding: 20px; text-align: center; }
+    .product img { width: 100%; height: 200px; object-fit: cover; border-radius: 10px; }
+    .product h3 { margin: 10px 0; }
+    .product button { background: #6f4e37; color: white; border: none; padding: 10px 20px; border-radius: 5px; cursor: pointer; }
+    .benefits { background: #fff3e6; padding: 30px; border-radius: 10px; margin: 20px 0; }
+    .benefits ul { list-style: none; padding: 0; }
+    .benefits li { padding: 10px 0; font-size: 1.1rem; }
+    .availability { background: #e6ffe6; padding: 30px; border-radius: 10px; margin: 20px 0; text-align: center; }
+    footer { background: #4a3322; color: white; text-align: center; padding: 20px; margin-top: 40px; }
+    footer a { color: #ffd700; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Caffinity</h1>
+  <p>From Bean to Cup</p>
+</header>
+
+<nav>
+  <a href="#products">Our Coffees</a>
+  <a href="#benefits">Benefits</a>
+  <a href="#availability">Where to Buy</a>
+  <a href="#contact">Contact Us</a>
+</nav>
+
+<div class="hero">
+  <p>Experience the World’s Best Coffee Flavors</p>
+</div>
+
+<div class="container" id="products">
+  <h2 class="section-title">Our Coffees</h2>
+  <div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?auto=format&fit=crop&w=800&q=80" alt="Dalgona Coffee">
+      <h3>Dalgona Coffee</h3>
+      <p>Trendy whipped Korean coffee.</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=800&q=80" alt="Espresso">
+      <h3>Espresso</h3>
+      <p>Rich, bold, and aromatic shot.</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=800&q=80" alt="Japanese Iced Coffee">
+      <h3>Japanese Iced Coffee</h3>
+      <p>Bright, floral, and refreshing.</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1536520002442-39764a41e967?auto=format&fit=crop&w=800&q=80" alt="Korean Iced Coffee">
+      <h3>Korean Iced Coffee</h3>
+      <p>Chilled perfection with milk & sweetness.</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1527515637462-daf8c28c0f1d?auto=format&fit=crop&w=800&q=80" alt="Latte">
+      <h3>Classic Latte</h3>
+      <p>Smooth, creamy, and comforting.</p>
+      <button>Buy Now</button>
+    </div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1617196039897-99352f6c47f6?auto=format&fit=crop&w=800&q=80" alt="Mocha">
+      <h3>Mocha</h3>
+      <p>Chocolate meets coffee in harmony.</p>
+      <button>Buy Now</button>
+    </div>
+  </div>
+</div>
+
+<div class="container benefits" id="benefits">
+  <h2 class="section-title">Benefits of Coffee</h2>
+  <ul>
+    <li>Boosts energy levels and focus</li>
+    <li>Rich in antioxidants</li>
+    <li>May improve physical performance</li>
+    <li>Helps burn fat naturally</li>
+    <li>Enhances mood and creativity</li>
+  </ul>
+</div>
+
+<div class="container availability" id="availability">
+  <h2 class="section-title">Available Near You</h2>
+  <p>Find us in your <strong>nearby coffee shops</strong> and order from:</p>
+  <p>👉 <strong>Blinkit, Zepto, Amazon, Swiggy Instamart</strong></p>
+  <a href="#products"><button>Order Now</button></a>
+</div>
+
+<div class="container" id="contact">
+  <h2 class="section-title">Contact Us</h2>
+  <p style="text-align:center;">📧 Email: support@caffinity.com | 📞 Phone: +91-9876543210</p>
+</div>
+
+<footer>
+  <p>&copy; 2025 Caffinity. From Bean to Cup.</p>
+  <p>Follow us on <a href="#">Instagram</a>, <a href="#">Facebook</a>, <a href="#">Twitter</a></p>
+</footer>
+
+</body>
+</html>
